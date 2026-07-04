@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        //var example
+    var fname = "Piyush"; //Global Scope
+    var fname = "Gaurav"; //re-declare allowed
+    fname = "Tanaya"; //re-assign allowed
+        document.write(fname + "<br>");
+
+        //let example
+    let lname = "Chougule"; // block scope or function scope
+    //let lname = "Ogale"; //re-declare not allowed
+    lname = "Ogale"; //re-assign allowed
+        document.write(lname + "<br>");
+
+        //const example
+    const cname = "FCT"; //block scope or function scope
+    //const cname = "TCS"; //re-declare not allowed
+    //cname = "TCS"; //re-assign not allowed
+        document.write(cname);
+ 
+
+    </script>
+
+    
+</body>
+</html>
