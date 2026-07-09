@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Elements</title>
+</head>
+<body>
+    <script>
+        //array modify or delete
+
+        var a = ["Anand",28,"Male","Sofware Engineer"];
+        document.write(a + "<br>");
+
+        a[3] = "Software Engineer";
+        a[1] = 30;
+        delete a [0];
+        document.write(a + "<br>");
+    </script><hr>
+
+    <script>
+        //Sorting and reverse
+        var a = ["Rohit","Anand","Piyush","Akshta","Pallavi","Prachi","Bhagyshri"];
+        document.write(a + "<br>");
+        a.sort();
+        document.write(a + "<br>");
+        
+        a.reverse();
+        document.write(a + "<br>");
+    </script><hr>
+
+    <script>
+        //Pop and Push
+        var a = ["Rohit","Anand","Piyush","Akshta","Pallavi","Prachi","Bhagyshri"];
+        document.write(a + "<br>");
+        a.pop();
+        a.pop();
+        a.pop();
+        document.write(a + "<br>");
+
+        a.push("Kajal");
+        a.push("Amruta");
+        document.write(a + "<br>");
+
+    </script><hr>
+
+    <script>
+        //Shift and Unshift
+        var a = ["Rohit","Anand","Piyush","Akshta","Pallavi","Prachi","Bhagyshri"];
+        document.write(a + "<br>");
+        a.shift();
+        a.shift();
+        document.write(a + "<br>");
+
+        a.unshift("Devidas");
+        a.unshift("Karu Tai");
+        document.write(a + "<br>");
+        
+        
+    </script><hr>
+
+    <script>
+        //Concat and Join
+        var a = ["Rohit","Anand","Piyush","Akshta","Pallavi","Prachi","Bhagyshri"];
+        var b = ["Ayush","Savita","Mayur","Prajakta","Amruta"];
+
+        var c = a.concat(b);
+        document.write(c + "<br>");
+
+        var d = c.join("/");
+        document.write(d + "<br>");
+
+    </script>
+</body>
+</html>

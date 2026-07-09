@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object in Array</title>
+</head>
+<body>
+    <script>
+        //List
+        var student = [
+            {name : "Piyush", age : 21, address : "Pune"},//Object 1
+            {name : "Ayush", age : 18, address : "Pune"},//Object 2
+            {name : "Savita", age : 40, address : "Akola"},//Object 3
+            {name : "Suhash", age : 21, address : "Beed"},//Object 4
+            {name : "Kartik", age : 20, address : "Delhi"},//Object 5
+        ]
+        console.log(student);
+        for(let a=0; a<student.length; a++){
+            document.write("Name - " + student[a].name + " age - " + student[a].age + " address - " + student[a].address + "<br>");
+        }
+    </script>
+</body>
+</html>
